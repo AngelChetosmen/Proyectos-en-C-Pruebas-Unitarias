@@ -1,0 +1,22 @@
+# Binarios y ejecutables
+bin/
+Release/
+*.exe # Ejecutables, importante no incluirlos en el repositorio
+*.out # Archivos de salida de compilación
+
+# Archivos generados por el sistema
+data/tareas.txt
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.user
+
+# Unity (no incluir los archivos fuente)
+!unity/unity.h
+!unity/unity.c
+unity/
+
+# Backup files
+*~
+*.bak

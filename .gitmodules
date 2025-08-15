@@ -1,0 +1,9 @@
+[submodule "Proyecto Calculadora"]
+	path = Proyecto Calculadora
+	url = https://github.com/AngelChetosmen/calculadora-c-unity
+[submodule "Proyecto Gestor de Tareas"]
+	path = Proyecto Gestor de Tareas
+	url = https://github.com/AngelChetosmen/Proyecto_Gestor_Tareas
+[submodule "Proyecto Mini Sistema de Reservas"]
+	path = Proyecto Mini Sistema de Reservas
+	url = https://github.com/AngelChetosmen/Proyecto_Mini_Sistema_de_Reservas

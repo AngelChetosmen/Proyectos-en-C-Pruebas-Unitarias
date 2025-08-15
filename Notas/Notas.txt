@@ -1,0 +1,5 @@
+En este apartado se guardaran las notas desarrolladas en el proyecto. 
+
+Finalidad: Construir proyectos que impliquen Programación Estructurada en lenguaje C o COBOL.
+
+========================================================================================
